@@ -12,11 +12,11 @@ defines a function
 
 syntax should look like this:
 
-define print(value):
+    define print(value):
 
-    log(value)
+        log(value)
 
-    return
+        return
 
 get:
 

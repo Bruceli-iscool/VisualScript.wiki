@@ -51,3 +51,21 @@ ArtSpeed:
 Syntax: artSpeed(speed)
 
 Sets the speed of the Turtle Graphics pen.
+
+ArtKey:
+
+Syntax: artKey(function, key)
+
+Binds a key to an action.
+
+ArtColor:
+
+Syntax: artColor(color)
+
+Sets a turtle color after the turtle has been created.
+
+ArtStatic:
+
+Syntax: artStatic(feature)
+
+Uses either dot or stamp

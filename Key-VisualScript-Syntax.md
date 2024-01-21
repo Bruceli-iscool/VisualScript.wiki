@@ -29,3 +29,7 @@ elif function
 //:
 
 comments
+
+size:
+
+length of a list

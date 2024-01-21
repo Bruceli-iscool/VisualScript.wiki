@@ -1,0 +1,1 @@
+VisualScript is an High-level programming language developed by Bruce Li in 2024. A language focused on graphic design, VisualScript is the to go langauge for graphic design. All Visualscript files are saved in .vs files.
